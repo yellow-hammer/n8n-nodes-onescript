@@ -102,6 +102,21 @@ export class OneScript implements INodeType {
 		usableAsTool: true,
 		properties: [
 			{
+				displayName: 'Операция',
+				name: 'operation',
+				type: 'options',
+				noDataExpression: true,
+				options: [
+					{
+						name: 'Выполнить',
+						value: 'execute',
+						// eslint-disable-next-line n8n-nodes-base/node-param-operation-option-action-miscased -- Автоисправление удаляет кириллицу.
+						action: 'Выполнить сценарий',
+					},
+				],
+				default: 'execute',
+			},
+			{
 				displayName: 'Режим',
 				name: 'mode',
 				type: 'options',
@@ -200,6 +215,7 @@ export class OneScript implements INodeType {
 				displayName: 'Таймаут (сек.)',
 				name: 'timeout',
 				type: 'number',
+				required: true,
 				typeOptions: {
 					minValue: 1,
 					maxValue: MAX_TIMEOUT_SECONDS,
@@ -213,6 +229,7 @@ export class OneScript implements INodeType {
 				displayName: 'Передать входящие данные',
 				name: 'passInput',
 				type: 'boolean',
+				required: true,
 				default: true,
 				displayOptions: {
 					show: {
