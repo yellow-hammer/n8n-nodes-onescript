@@ -23,7 +23,7 @@
 		"lint:fix": "n8n-node lint --fix",
 		"release": "n8n-node release",
 		"prepublishOnly": "n8n-node prerelease",
-		"check": "node scripts/check-output.mjs && node scripts/check-autumn-protocol.mjs",
+		"check": "node scripts/check-output.mjs && node scripts/check-autumn-protocol.mjs && node scripts/check-node-parameters.mjs",
 		"check:autumn": "node scripts/check-command.mjs && node scripts/check-autumn-inline.mjs && node scripts/check-autumn.mjs"
 	},
 	"files": [
