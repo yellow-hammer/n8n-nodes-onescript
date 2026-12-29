@@ -46,7 +46,8 @@
 		"eslint": "9.32.0",
 		"prettier": "3.6.2",
 		"release-it": "^21.1.0",
-		"typescript": "5.9.2"
+		"typescript": "5.9.2",
+		"n8n-workflow": "2.50.16"
 	},
 	"peerDependencies": {
 		"n8n-workflow": "*"
@@ -57,6 +58,9 @@
 		"handlebars": "4.7.10",
 		"qs": "6.16.0",
 		"stream-json": "3.7.0",
-		"uuid": "11.1.1"
+		"uuid": "11.1.1",
+		"@langchain/community@1.1.27": {
+			"@browserbasehq/stagehand": "npm:empty-npm-package@1.0.0"
+		}
 	}
 }
