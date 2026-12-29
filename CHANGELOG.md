@@ -5,6 +5,20 @@
 Формат основан на [Keep a Changelog](https://keepachangelog.com/ru/1.0.0/),
 и этот проект придерживается [Semantic Versioning](https://semver.org/lang/ru/).
 
+## [0.2.2] - 2026-12-29
+
+
+### Исправления
+
+- Адаптировали параметры OneScript к проверкам n8n-node 1.7
+
+- **deps:** Убрали уязвимую версию Zod из зависимостей сборки
+
+- **deps:** Обновили axios, basic-ftp и qs в зависимостях сборки
+
+- **deps:** Обновили css-select и minimatch в инструментах разработки
+
+
 ## [0.2.1] - 2026-11-06
 
 
