@@ -13,7 +13,7 @@ export default [
 		files: ['package.json'],
 		rules: {
 			// Транзитивные dev-зависимости @n8n/node-cli и release-it закрепляют
-			// уязвимые axios, qs, uuid, basic-ftp, stream-json и handlebars.
+			// уязвимые axios, uuid, basic-ftp, stream-json и handlebars.
 			// Dependabot не может поднять их в пределах этих ограничений и падает
 			// с security_update_not_possible. overrides ставят уже исправленные версии.
 			'@n8n/community-nodes/no-overrides-field': 'off',
