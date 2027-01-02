@@ -78,29 +78,10 @@ jobs:
             git push origin main
           fi
 
-      - name: Установить Rust toolchain
-        if: github.event_name == 'workflow_dispatch'
-        uses: dtolnay/rust-toolchain@stable
-
-      - name: Кэшировать cargo
-        if: github.event_name == 'workflow_dispatch'
-        uses: actions/cache@v4
-        with:
-          path: |
-            ~/.cargo/bin/
-            ~/.cargo/registry/index/
-            ~/.cargo/registry/cache/
-            ~/.cargo/git/db/
-          key: ${{ runner.os }}-cargo-git-cliff
-          restore-keys: |
-            ${{ runner.os }}-cargo-git-cliff-
-
       - name: Установить git-cliff
         if: github.event_name == 'workflow_dispatch'
         run: |
-          if ! command -v git-cliff >/dev/null 2>&1; then
-            cargo install git-cliff --locked
-          fi
+          npm install --global git-cliff@2.14.2
           git-cliff --version
 
       - name: Сгенерировать CHANGELOG
